@@ -1,0 +1,7 @@
+django
+djangorestframework
+sentence-transformers
+chromadb
+transformers
+torch
+pypdf
